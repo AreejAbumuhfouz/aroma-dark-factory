@@ -1,0 +1,24 @@
+{
+  "human_lines_of_app_code": 0,
+  "human_messages_after_dispatch": 0,
+  "stages": [],
+  "totals": {
+    "tests": 0,
+    "tests_passed": 0,
+    "fix_loops": 0,
+    "faults_planted": 0,
+    "faults_caught": 0,
+    "fault_catch_rate": null,
+    "wall_clock_minutes": null
+  },
+  "stage_template": {
+    "id": "S1",
+    "tests": 0,
+    "passed": 0,
+    "fix_loops": 0,
+    "critic_rejects": 0,
+    "faults_planted": 0,
+    "faults_caught": 0,
+    "minutes": 0
+  }
+}
