@@ -11,6 +11,7 @@ CRITIC reviews every diff and plants hidden faults to prove the tests actually c
 No seat grades its own work.
 
 ## How it works
+Setup in BAND Desktop: [SETUP.md](SETUP.md).
 See [FACTORY.md](FACTORY.md) for the pipeline and gates, [mandates/](mandates/) for each seat,
 and [protocol/messages.md](protocol/messages.md) for the message format.
 
