@@ -10,6 +10,19 @@ Source: docs.band.ai/band-desktop (Band Desktop 0.4.x, formerly "Jam").
   Band Desktop does not provide model access: each runtime uses its own login or key.
 - Docker, to test the built service with no network.
 
+## 1b. Install OpenCode + a local open-weight model (macOS)
+```
+# OpenCode (coding agent runtime)
+curl -fsSL https://opencode.ai/v2/install | bash
+
+# Ollama (local models) — or download the app from ollama.com/download
+brew install ollama
+ollama serve            # keep running in its own terminal
+ollama pull qwen3:8b    # a small open-weight model; pull a second family for the Verifier
+```
+OpenCode finds Ollama at http://127.0.0.1:11434 by itself. Open `opencode`, run `/models`, pick the model.
+For API models instead: run `/connect` in OpenCode and choose OpenRouter (key in `OPENROUTER_API_KEY`, never in the repo).
+
 ## 2. Install Band Desktop
 Download the installer for your platform from docs.band.ai/band-desktop/install:
 
